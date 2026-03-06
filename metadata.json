@@ -1,0 +1,5 @@
+{
+  "name": "The Bottle Universe by Mozalio",
+  "description": "Premium AI assistant for liquor, wine, and beer stores. Provides product expertise, pairings, and recommendations via a kiosk-optimized interface.",
+  "requestFramePermissions": ["microphone", "camera"]
+}
